@@ -12,11 +12,11 @@ RSpec.describe "RejectInvalidEmailRequestTest" do
   end
 
   def when_a_body_that_is_not_json_is_posted
-    send_to_emailer(:post, body: "this is not json")
+    send_from_dont_forget(:post, body: "this is not json")
   end
 
   def when_a_get_request_is_sent
-    send_to_emailer(:get)
+    send_from_dont_forget(:get)
   end
 
   def then_the_response_is(status, response)
