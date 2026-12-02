@@ -18,7 +18,7 @@ RSpec.describe "ReceiveEmailTest" do
   end
 
   def when_the_email_is_posted
-    send_to_emailer(:post, body: email_json)
+    send_from_dont_forget(:post, body: email_json)
   end
 
   def then_the_response_is_no_content(response)
